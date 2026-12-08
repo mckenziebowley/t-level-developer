@@ -1,1 +1,25 @@
+resources = [
+    {"title": "Addition", "subject": "Maths" ,  "difficulty": "Easy"},
+    {"title": "Biology", "subject": "Science" , "difficulty": "Medium"},
+    {"title": "Spelling", "subject": "English", "difficulty": "Hard"},
+    {"title": "Python", "subject": "IT", "difficulty": "Hard"},
+    {"title": "Chemistry", "subject": "Science", "difficulty": "Hard"}
 
+]
+def display_all():
+    for resource in resources:
+        print(resource)
+
+def display_subject(subject):
+    found = False
+    for resource in resources:
+        if resource["subject"].lower() == subject.lower():
+            print(resource)
+            found = True
+    if not found:
+        print("No resources found.")
+
+display_all()
+
+subject = input("Enter a subject: ")
+display_subject(subject)
